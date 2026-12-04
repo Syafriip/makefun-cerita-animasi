@@ -6,7 +6,7 @@ Deterministic: no network, no clock, no randomness.
 """
 import os
 
-LINE = 'Sinta, 9 tahun, menyalakan mercusuar tua setiap malam menggantikan kakeknya yang sakit. Suatu malam badai, lampunya menuntun pulang sebuah perahu yang tersesat, dan semua orang senang.'
+LINE = "Setiap malam pukul tujuh, Sinta, 9 tahun, menaiki tangga mercusuar tua di kampungnya dan menyalakan lampu raksasa itu sendirian, karena penjaganya — kakeknya — sudah tiga bulan terbaring sakit. Ia tidak tahu kode kapal; ia hanya memutar lampunya tiga kali ke kiri, seperti diajarkan kakek: artinya 'pulanglah, ada yang menunggu.' Suatu malam badai, sebuah perahu nelayan kecil yang tersesat mengikuti putaran aneh itu sampai ke dermaga — di dalamnya ayah Sinta, yang hilang di laut sejak musim lalu, berdiri menggigil sambil memeluk jaring kosong. Kakek tersenyum dari pintu mercusuar dan berbisik, 'Lampu tidak mencari kapal yang besar; ia mencari yang tersesat.' Malam berikutnya, dua lampu menyala di mercusuar itu: satu diputar Sinta, satu dipegang ayahnya."
 LIMIT = 1000
 
 
